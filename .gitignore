@@ -28,3 +28,6 @@ yarn-error.log
 
 *.sql
 /keuangan-kantor/
+
+*.sql
+/keuangan-kantor/
