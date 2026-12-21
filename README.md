@@ -74,3 +74,4 @@ Seeder ini opsional dan terpisah dari `DatabaseSeeder`, agar data contoh tidak o
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+# keuangan-kantor
